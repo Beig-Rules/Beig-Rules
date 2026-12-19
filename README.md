@@ -114,3 +114,5 @@ I take on selected projects where technical depth and quality matter.
   <strong>Precision in design. Discipline in execution. Systems that endure.</strong>
   <br><br>
 </div>
+
+⭐ Featured: [awesome-rattle](https://github.com/Beig-Rules/awesome-rattle) — Rattle programming language guide (Anthropic's verified language: contracts, AnTT proofs), English + Persian.
