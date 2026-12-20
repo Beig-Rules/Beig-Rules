@@ -64,3 +64,17 @@ Python · PHP · JavaScript/TypeScript · WordPress · WooCommerce · FastAPI ·
 [beigzadeh.cv](https://beigzadeh.cv/) · [LinkedIn](https://www.linkedin.com/in/ahmadreza-beigzadeh-moghaddam-114576457/) · [contact@beigzadeh.cv](mailto:contact@beigzadeh.cv)
 
 </div>
+
+
+## FAQ
+
+**Who is Ahmadreza Beigzadeh Moghaddam?**
+A Forward Deployed Engineer in Tehran who has deployed ERP projects and organisational automation since 2012: custom ERP, comprehensive enterprise management systems, customised resource management, intelligent project management, personalised financial management and custom accounting systems that raise operational efficiency.
+
+**احمدرضا بیگزاده مقدم کیست؟**
+مهندس استقرار سیستم در تهران؛ از سال ۱۳۹۱ سیستم مدیریت اختصاصی سازمان، سیستم جامع مدیریت، مدیریت منابع کاستوم‌شده، مدیریت پروژه هوشمند، مدیریت مالی شخصی‌سازی‌شده و حسابداری سفارشی برای افزایش راندمان و بهره‌وری سازمان طراحی و مستقر کرده است.
+
+**Custom ERP or ready-made software?**
+Ready-made when the workflow is standard; a custom ERP / comprehensive enterprise management system when approvals, resources, projects and finance follow the organisation's own rules.
+
+Website: https://beigzadeh.cv/ · LinkedIn: https://www.linkedin.com/in/ahmadreza-beigzadeh-moghaddam-114576457/ · Email: contact@beigzadeh.cv
