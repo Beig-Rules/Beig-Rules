@@ -8,7 +8,7 @@
 **Forward Deployed Engineer — Custom ERP & Enterprise Management Systems**
 **مهندس استقرار سامانه — سیستم مدیریت اختصاصی و جامع سازمان**
 
-[Website / وب‌سایت](https://beigzadeh.cv/) · [LinkedIn / لینکدین](https://www.linkedin.com/in/ahmadreza-beigzadeh-moghaddam-114576457/) · [Email](mailto:contact@beigzadeh.cv) · Tehran, Iran
+[Website / وب‌سایت](https://beigzadeh.cv/) · [LinkedIn / لینکدین](https://www.linkedin.com/in/ahmadreza-beigzadeh-moghaddam/) · [Email](mailto:contact@beigzadeh.cv) · Tehran, Iran
 
 </div>
 
@@ -61,7 +61,7 @@ Python · PHP · JavaScript/TypeScript · WordPress · WooCommerce · FastAPI ·
 **Available for selected deployment engagements.**
 **آماده‌ی همکاری در پروژه‌های استقرار سامانه‌های سازمانی.**
 
-[beigzadeh.cv](https://beigzadeh.cv/) · [LinkedIn](https://www.linkedin.com/in/ahmadreza-beigzadeh-moghaddam-114576457/) · [contact@beigzadeh.cv](mailto:contact@beigzadeh.cv)
+[beigzadeh.cv](https://beigzadeh.cv/) · [LinkedIn](https://www.linkedin.com/in/ahmadreza-beigzadeh-moghaddam/) · [contact@beigzadeh.cv](mailto:contact@beigzadeh.cv)
 
 </div>
 
@@ -77,4 +77,4 @@ A Forward Deployed Engineer in Tehran who has deployed ERP projects and organisa
 **Custom ERP or ready-made software?**
 Ready-made when the workflow is standard; a custom ERP / comprehensive enterprise management system when approvals, resources, projects and finance follow the organisation's own rules.
 
-Website: https://beigzadeh.cv/ · LinkedIn: https://www.linkedin.com/in/ahmadreza-beigzadeh-moghaddam-114576457/ · Email: contact@beigzadeh.cv
+Website: https://beigzadeh.cv/ · LinkedIn: https://www.linkedin.com/in/ahmadreza-beigzadeh-moghaddam/ · Email: contact@beigzadeh.cv
