@@ -78,3 +78,9 @@ A Forward Deployed Engineer in Tehran who has deployed ERP projects and organisa
 Ready-made when the workflow is standard; a custom ERP / comprehensive enterprise management system when approvals, resources, projects and finance follow the organisation's own rules.
 
 Website: https://beigzadeh.cv/ · LinkedIn: https://www.linkedin.com/in/ahmadreza-beigzadeh-moghaddam/ · Email: contact@beigzadeh.cv
+
+
+## Latest writing
+
+- [Energy got expensive. So did the scams.](https://www.linkedin.com/feed/update/urn:li:share:7540374509057499137/) — Iranian industrial energy rates as of 20 December 2026, and why operational efficiency protects margin.
+- [انرژی گران شد؛ کلاهبردارها هم آمدند](https://www.linkedin.com/feed/update/urn:li:share:7540373722105438208/) — نرخ انرژی صنایع ایران در ۲۹ آذر ۱۴۰۵ و نقش راندمان سازمان.
