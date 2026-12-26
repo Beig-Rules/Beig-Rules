@@ -82,5 +82,12 @@ Website: https://beigzadeh.cv/ · LinkedIn: https://www.linkedin.com/in/ahmadrez
 
 ## Latest writing
 
+- [Closing the Month in Days, Not Weeks — month-end close, reconciliation and custom accounting workflows in custom ERP](https://doi.org/10.5281/zenodo.25650601) — working paper, 26 December 2026.
+- [The Same Five Experts on Every Project — resource capacity planning and allocation in custom ERP](https://doi.org/10.5281/zenodo.25623909) — working paper, 25 December 2026.
+- [Build, Buy, or Blend? A five-year total-cost and fit test for custom ERP vs off-the-shelf ERP](https://doi.org/10.5281/zenodo.25592619) — working paper, 24 December 2026.
+- [From Excel Chaos to One Source of Truth — master-data governance and ERP data migration](https://doi.org/10.5281/zenodo.25556861) — working paper, 23 December 2026.
+- [Who Changed What, When — and Who Approved It? Audit trails and internal controls in custom ERP systems](https://doi.org/10.5281/zenodo.25517577) — working paper, 22 December 2026.
+- [Custom ERP and Enterprise Management Systems for Operational Efficiency in Iranian Organisations under Energy-Cost Pressure](https://doi.org/10.5281/zenodo.25482308) — working paper, 21 December 2026.
+
 - [Energy got expensive. So did the scams.](https://www.linkedin.com/feed/update/urn:li:share:7540374509057499137/) — Iranian industrial energy rates as of 20 December 2026, and why operational efficiency protects margin.
 - [انرژی گران شد؛ کلاهبردارها هم آمدند](https://www.linkedin.com/feed/update/urn:li:share:7540373722105438208/) — نرخ انرژی صنایع ایران در ۲۹ آذر ۱۴۰۵ و نقش راندمان سازمان.
